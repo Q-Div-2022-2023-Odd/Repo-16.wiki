@@ -1,1 +1,0 @@
-## |4.4 Selection of means for each concepts
