@@ -14,6 +14,14 @@
  # 4.2 Function tree
 
 ![Function tree](https://user-images.githubusercontent.com/119653310/209166696-7140b638-429f-43bd-a302-dd204739d7db.png)
+# 4.3 Morphological chart
+ |  SL No   |  Subfunctions                      | Means 1            | Means 2     | Means 2      | Means 3     | Means 4     |   
+ |----------|------------------------------------|--------------------|-------------|--------------|-------------|-------------|
+ | 1        |Water supply                        |Pipe                |             |              |             |             |
+ | 2        |Storage of excess water             |Plastic container   |             |              |             |             |
+ | 3        |To increse the speed of the water   |DC Pump             |             |              |             |             |
+ | 4        |Power supply                        |Battery             |             |              |             |             |
+ | 5        |Plant holders                       |Plastic cups        | Pipes       | Tray         |             |             |
+ | 6        |Water/Temperature                   |Sensor              |             |              |             |             |
 
-4.3 Morphological chart 
            
