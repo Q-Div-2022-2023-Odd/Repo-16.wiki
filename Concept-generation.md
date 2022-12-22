@@ -8,5 +8,12 @@
   |5      |                                   |Minimize the chance of fungus production       |
   |6      |                                   |Climate management                             |
   |7      |                                   |Capacity to replace sunlight                   |
-  |8      |                                   |Usage of less water                            | 
-  |9      | 
+  |8      |                                   |age of less water                              |
+
+
+ # 4.2 Function tree
+
+![Function tree](https://user-images.githubusercontent.com/119653310/209166696-7140b638-429f-43bd-a302-dd204739d7db.png)
+
+4.3 Morphological chart 
+           
