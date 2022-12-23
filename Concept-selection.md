@@ -11,13 +11,3 @@ Pugh Chart
 | score (-)
 | TOTAL            |34
  
-Justification for score given 
- 
-| Design no  | Objectives     |  Scores alloted | Justification for scores |
-|     1      | Safety         | 
-|            | Attractive     | 
-|            | Portability    |
-|            | Ease of Use    | 
-|            | Cost           |
- 
-     
