@@ -23,5 +23,13 @@
  | 4        |Power supply                        |Battery             |             |              |             |             |
  | 5        |Plant holders                       |Plastic cups        | Pipes       | Tray         |             |             |
  | 6        |Water/Temperature                   |Sensor              |             |              |             |             |
-
-           
+ 
+ # 4.4  concept generation
+           Design 1:
+![NIKI](https://user-images.githubusercontent.com/119653310/209300778-883830e7-ede8-42d2-89cd-6ab25851dccb.jpg)
+            Design 2:
+![IMG-20221223-WA0001](https://user-images.githubusercontent.com/119653310/209300930-54b6908d-1a4c-480d-a559-33c1170c98d3.jpg)
+           Design 3:
+![IMG-20221223-WA0000](https://user-images.githubusercontent.com/119653310/209301060-3928b429-2059-4027-a973-5a80db3a166e.jpg)
+           Design 4:
+![IMG-20221223-WA0006](https://user-images.githubusercontent.com/119653310/209301140-8259d87d-f5d7-45a5-bc37-8280af657093.jpg)
