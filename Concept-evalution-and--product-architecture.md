@@ -1,4 +1,4 @@
-Pugh Chart 
+ # Pugh Chart 
 
 | Design Ojectives | Weights | Design 1| Design 2 | Design 3 | Design 4 | 
 |------------------|---------|---------|----------|----------|----------|
