@@ -1,3 +1,2 @@
-### |NEED STATEMENT:
-                   Design a automated hydrophonic fodder which is able to grow plants without soil and consume less amount of water and provide nutrients.
-System should be portable and should not be labour intensive.The system relays to modulate ights,air exhaust fan and humidifier.Automatically adjust water to target pH range by dispensing acid/base solutions.The budget of the system should not increase Rs.      .The system should take less space and can groe fodder in 8-10 days.Growing the fodder through the system is simple and cost effective. 
+## |NEED STATEMENT
+      ARK agri tech startup is developing low cost automated systems to grow microgreens domestically,especially for urban city compact homes.Increasing nutri awareness has generated this global need.
