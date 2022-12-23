@@ -2,14 +2,14 @@ Pugh Chart
 
 | Design Ojectives | Weights | Design 1| Design 2 | Design 3 | Design 4 | 
 |------------------|---------|---------|----------|----------|----------|
-| Safety           |         |         |          |          |          |
-| Attractive       |         |         |          |          |          |
-| Portability 
-| Ease of Use 
-| Cost
+| Safety           |7         |         |          |          |          |
+| Attractive       |8        |         |          |          |          |
+| Portability      |7
+| Ease of Use      |7
+| Cost             |7
 | Score (+)
 | score (-)
-| TOTAL
+| TOTAL            |34
  
 Justification for score given 
  
