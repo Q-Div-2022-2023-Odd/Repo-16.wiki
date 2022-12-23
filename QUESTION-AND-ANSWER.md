@@ -8,7 +8,7 @@
 |6.               |Colour you want theb system to be?          |Anything that is asthetically pleasing|yes              |                |                             
 |7.               |Do you want the system to be semi automatic |semi or fully automatic              |                  |                |yes                            
 |                 | or fully automatic                         |                                     |                  |                |                               
-|8.               |Which are the crops you want to grow?       |Barley                               |yes               |                |                      
+|8.               |Which are the crops you want to grow?       |Barley ,maize                        |  yes             |                |                        
 |9.               |How much amount of water you can provide?   |5-6 liters a day                     |                  |yes             |
 |10.              |Should the system be indoor or outdoor?     |Indoor                               |yes               |                |                        
 |11.              |How much space should it consume?           |2sq.ft                               |                  |yes             |                          
