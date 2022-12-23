@@ -2,11 +2,11 @@
 
 | Design Ojectives | Weights | Design 1| Design 2 | Design 3 | Design 4 | 
 |------------------|---------|---------|----------|----------|----------|
-| Safety           |7         |         |          |          |          |
-| Attractive       |8        |         |          |          |          |
-| Portability      |7
-| Ease of Use      |7
-| Cost             |7
+| Safety           |7        | +       |Datum     |+         |+         |
+| Attractive       |8        |-        |Datum     |-         |+         |
+| Portability      |7        |         |Datum     |          |          |
+| Ease of Use      |7        |         |Datum     |          |          |
+| Cost             |7        |         
 | Score (+)
 | score (-)
 | TOTAL            |34
