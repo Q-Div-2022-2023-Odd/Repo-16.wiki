@@ -5,8 +5,7 @@
   |2      |Water efficient                    |Indication of level of water                   |
   |3      |Effortless gardening               |Provide nutrition                              |
   |4      |Space efficient                    |good yield                                     |
-  |5      |                                   |Minimize the chance of fungus production       |
-  |6      |                                   |Climate management                             |
+  |5      |less workforce and transport       |Minimize the chance of fungus production       |                           
   |7      |                                   |Capacity to replace sunlight                   |
   |8      |                                   |Usage of less water                             |
 
