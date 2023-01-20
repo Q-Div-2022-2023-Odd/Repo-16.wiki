@@ -15,3 +15,17 @@ Flow Chart :
 <img width="375" alt="image" src="https://user-images.githubusercontent.com/120157104/213651959-77eb72cd-d4b7-48bc-b477-d24e8d616c01.png">
 
 
+
+
+
+
+
+
+
+
+
+
+Bill materials:
+
+
+
