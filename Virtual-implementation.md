@@ -7,6 +7,11 @@ Flow Chart :
 
 ![image](https://user-images.githubusercontent.com/119642693/213647465-1cc5e67e-62f6-4446-94e5-71981637d91d.png)
 
-Rotating disc:
-Circuit diagram:
+##  Rotating disc:
+# Circuit diagram:
 <img width="482" alt="image" src="https://user-images.githubusercontent.com/120157104/213647988-9c1dc174-a36c-4a06-8fa0-c1bbaba2db84.png">
+
+# Flow chart:
+<img width="375" alt="image" src="https://user-images.githubusercontent.com/120157104/213651959-77eb72cd-d4b7-48bc-b477-d24e8d616c01.png">
+
+
